@@ -1,5 +1,88 @@
 [
   {
+    "id": "surviving-mars-relaunched-1797042634000",
+    "title": "Surviving Mars: Relaunched – Ultimate Edition, v1.2.0.411514 + 3 DLCs",
+    "url": "https://fitgirl-repacks.site/surviving-mars-relaunched/",
+    "image": "https://i3.imageban.ru/out/2025/11/13/c2dd5297f4cc7ccade6f417022c2a754.jpg",
+    "categories": [],
+    "date": "2026-12-12T05:30:34+03:00",
+    "year": "2026",
+    "genres": "Management, Strategy, 3D, Real-time",
+    "companies": "Paradox Interactive, Haemimont Games",
+    "languages": "RUS/ENG/MULTI9",
+    "originalSize": "9.9 GB",
+    "repackSize": "6.2 GB",
+    "discussionUrl": "https://cs.rin.ru/forum/viewtopic.php?f=10&t=151047"
+  },
+  {
+    "id": "waltz-and-jam-1797035630000",
+    "title": "Waltz and Jam – v1.0.0.r59808",
+    "url": "https://fitgirl-repacks.site/waltz-and-jam/",
+    "image": "https://i7.imageban.ru/out/2026/12/12/3b6666547d3c1280ca913de3187470e3.jpg",
+    "categories": [
+      "Lossless Repack"
+    ],
+    "date": "2026-12-12T03:33:50+03:00",
+    "year": "2026",
+    "genres": "Arcade, Platform adventure, Top-down, 3D",
+    "companies": "Krafton Game Union, Flyway Games",
+    "languages": "RUS/ENG/MULTI11",
+    "originalSize": "3.9 GB",
+    "repackSize": "2.1 GB",
+    "discussionUrl": "https://cs.rin.ru/forum/viewtopic.php?f=10&t=160191"
+  },
+  {
+    "id": "dragonsword-awakening-1797030030000",
+    "title": "DragonSword: Awakening – Deluxe Edition, v1.1.2 + 23 DLCs/Bonuses",
+    "url": "https://fitgirl-repacks.site/dragonsword-awakening/",
+    "image": "https://i8.imageban.ru/out/2026/07/25/0e8a3a4704712fbc1022d9421e9ebfb2.jpg",
+    "categories": [
+      "Lossless Repack"
+    ],
+    "date": "2026-12-12T02:00:30+03:00",
+    "year": "2026",
+    "genres": "RPG, Action RPG, Open world, Third-person, 3D",
+    "companies": "",
+    "languages": "RUS/ENG/MULTI11",
+    "originalSize": "16.7 GB",
+    "repackSize": "12/12.2 GB",
+    "discussionUrl": "https://cs.rin.ru/forum/viewtopic.php?f=10&t=157166"
+  },
+  {
+    "id": "goldilock-one-the-mists-of-jakaira-1797028722000",
+    "title": "Goldilock One: The Mists of Jakaira – v0.0.90.2",
+    "url": "https://fitgirl-repacks.site/goldilock-one-the-mists-of-jakaira/",
+    "image": "https://i5.imageban.ru/out/2026/12/11/c02326a4da991cbcdd83b893551c96ad.jpg",
+    "categories": [
+      "Lossless Repack"
+    ],
+    "date": "2026-12-12T01:38:42+03:00",
+    "year": "2026",
+    "genres": "RPG, Action RPG, Third-person, 3D",
+    "companies": "",
+    "languages": "RUS/ENG/MULTI16",
+    "originalSize": "9.8 GB",
+    "repackSize": "6.6 GB",
+    "discussionUrl": "https://cs.rin.ru/forum/viewtopic.php?f=10&t=155003"
+  },
+  {
+    "id": "log-away-1797012016000",
+    "title": "Log Away: The Seasons Bundle – v1.8 + 3 DLCs",
+    "url": "https://fitgirl-repacks.site/log-away/",
+    "image": "https://i8.imageban.ru/out/2026/06/18/a61d678eaeddadada5002e69160c605e.jpg",
+    "categories": [
+      "Lossless Repack"
+    ],
+    "date": "2026-12-11T21:00:16+03:00",
+    "year": "2026",
+    "genres": "Lifestyle, Managerial, Item crafting, Open world, First-person, Top-down, 3D",
+    "companies": "",
+    "languages": "RUS/ENG/MULTI16",
+    "originalSize": "8.1 GB",
+    "repackSize": "4.5 GB",
+    "discussionUrl": "https://cs.rin.ru/forum/viewtopic.php?f=10&t=153637"
+  },
+  {
     "id": "dont-fret-1796946302000",
     "title": "Don’t Fret – v6255",
     "url": "https://fitgirl-repacks.site/dont-fret/",
@@ -537,9 +620,7 @@
     "title": "John Carpenter’s Toxic Commando – Blood Edition, v4.0 + 3 DLCs",
     "url": "https://fitgirl-repacks.site/john-carpenters-toxic-commando/",
     "image": "https://i8.imageban.ru/out/2026/12/04/f0bd346a654733717ab7367c606b8047.jpg",
-    "categories": [
-      "Lossless Repack"
-    ],
+    "categories": [],
     "date": "2026-12-04T05:00:25+03:00",
     "year": "2026",
     "genres": "Action, Shooter, First-person, 3D, Zombies",
@@ -612,7 +693,7 @@
     "companies": "",
     "languages": "RUS/ENG/MULTI13",
     "originalSize": "208.8 GB",
-    "repackSize": "147.4 GBor",
+    "repackSize": "147.4 GBLaunchers",
     "discussionUrl": ""
   },
   {
@@ -720,7 +801,9 @@
     "title": "Astro Bot – v1.019.000 (Recompiled for PC v1.2.33)",
     "url": "https://fitgirl-repacks.site/astro-bot/",
     "image": "https://i8.imageban.ru/out/2026/12/01/21550c0ca9c12957708875de156f29d9.jpg",
-    "categories": [],
+    "categories": [
+      "Lossless Repack"
+    ],
     "date": "2026-12-01T03:59:22+03:00",
     "year": "2026",
     "genres": "Arcade, Jump and run, Third-person, 3D",
